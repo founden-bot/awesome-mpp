@@ -190,6 +190,7 @@ Services with built-in MPP payment support:
 - [ScreenshotOne](https://screenshotone.com) - Website screenshot API for capturing any URL as PNG, JPEG, WebP, or PDF.
 - [Billboard](https://x.com/MPPBillboard) - Post to @MPPBillboard on X with dynamic pricing that doubles per post.
 - [Clado](https://clado.ai) - People search, LinkedIn enrichment, and deep research for lead generation.
+- [Suprsonic](https://suprsonic.ai/pay-per-call) - Unified pay-per-call AI agent API (web search, JS-rendered scraping, screenshots, email verification, work email finding, profile and company enrichment, site intelligence) supporting both MPP (Tempo USDC.e, gas sponsored) and x402 (Base USDC) at $0.01 to $0.04 per call.
 
 ### Proxied via Tempo
 
