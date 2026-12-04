@@ -190,6 +190,7 @@ Services with built-in MPP payment support:
 - [ScreenshotOne](https://screenshotone.com) - Website screenshot API for capturing any URL as PNG, JPEG, WebP, or PDF.
 - [Billboard](https://x.com/MPPBillboard) - Post to @MPPBillboard on X with dynamic pricing that doubles per post.
 - [Clado](https://clado.ai) - People search, LinkedIn enrichment, and deep research for lead generation.
+- [Almighty 3D](https://almighty.you/openapi.json) - Pay-per-call AI text-to-3D and image-to-3D GLB model generation ($1.00 USD via Tempo USDC.e MPP and Base USDC x402, free status polling).
 
 ### Proxied via Tempo
 
